@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话花费条",
+    "description": "在输入框上方显示当前会话每轮对话的 token 用量和花费估算。",
+    "detail": "docs/DETAIL.md"
+  }
+}

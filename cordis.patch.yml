@@ -1,0 +1,3 @@
+- insert:
+    - id: session-cost-bar
+      name: '@local/session-cost-bar'

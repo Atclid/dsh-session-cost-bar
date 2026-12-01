@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session cost bar",
+    "description": "Shows the estimated cost and token usage of every conversation turn in a strip above the composer.",
+    "detail": "docs/DETAIL.md"
+  }
+}
